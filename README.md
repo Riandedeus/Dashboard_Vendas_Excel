@@ -1,4 +1,4 @@
-# 📊 Sales Dashboard
+# 📊 Dashboard
 
 Este projeto é um **Dashboard de Vendas Interativo** desenvolvido em Excel, focado na análise de indicadores-chave de desempenho (KPIs) para suporte à tomada de decisão estratégica. O projeto utiliza uma arquitetura separada por camadas para garantir escalabilidade e fácil manutenção.
 
